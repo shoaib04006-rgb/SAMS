@@ -255,7 +255,7 @@ export default function DashboardView({ user, onNavigate }) {
           <KpiCard
             title="Current SGPA"
             value={data.kpis.sgpa}
-            subtitle="3rd Semester CSE"
+            subtitle="Current Semester"
             icon={Award}
             accent="bg-indigo-50 text-indigo-600"
           />
@@ -283,7 +283,7 @@ export default function DashboardView({ user, onNavigate }) {
           <KpiCard
             title="Total Students"
             value={data.kpis.total_students}
-            subtitle="3rd Semester Batch"
+            subtitle="Registered Students"
             icon={Users}
             accent="bg-indigo-50 text-indigo-600"
           />

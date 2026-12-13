@@ -155,7 +155,7 @@ export default function AcademicsView({ user }) {
       <div className="bg-white rounded-xl border border-slate-200 p-5 shadow-xs space-y-4">
         <h3 className="text-sm font-bold text-slate-900 flex items-center gap-2">
           <Calendar className="w-4 h-4 text-indigo-600" />
-          3rd Semester CSE Weekly Timetable
+          Weekly Timetable
         </h3>
 
         {isStaff && (

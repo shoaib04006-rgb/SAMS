@@ -169,7 +169,7 @@ export default function MarksView({ user }) {
         <div>
           <h2 className="text-base font-bold text-slate-900">Marks &amp; SGPA Analytics</h2>
           <p className="text-xs text-slate-500">
-            Internal (30) + Mid-Sem (20) + End-Sem (50) = 100 Marks | 10-Point B.Tech SGPA Scale
+            Internal (30) + Mid-Sem (20) + End-Sem (50) = 100 Marks | 10-Point SGPA Scale
           </p>
         </div>
         <div className="flex items-center gap-2">

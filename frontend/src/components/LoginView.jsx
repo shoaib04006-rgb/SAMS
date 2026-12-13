@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import {
   CheckCircle2,
-  Database,
   GraduationCap,
   Lock,
   Mail,
@@ -102,10 +101,6 @@ export default function LoginView({ onAuthSuccess }) {
         {/* Left Hero Panel */}
         <div className="bg-gradient-to-br from-indigo-600 to-blue-700 text-white p-8 md:p-10 flex flex-col justify-between">
           <div>
-            <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur px-3 py-1.5 rounded-full text-xs font-medium mb-6">
-              <Database className="w-3.5 h-3.5" />
-              B.Tech CSE - 3rd Semester Project
-            </div>
             <div className="flex items-center gap-3 mb-4">
               <div className="p-3 bg-white/15 rounded-xl">
                 <GraduationCap className="w-8 h-8 text-white" />

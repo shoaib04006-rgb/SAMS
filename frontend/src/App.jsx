@@ -90,7 +90,7 @@ export default function App() {
             </div>
             <div>
               <h1 className="font-bold text-base tracking-tight">SSMS Portal</h1>
-              <p className="text-[11px] text-slate-400">B.Tech CSE - Sem 3</p>
+              <p className="text-[11px] text-slate-400">Attendance Portal</p>
             </div>
           </div>
 
